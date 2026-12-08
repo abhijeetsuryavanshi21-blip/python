@@ -186,3 +186,4 @@ document.getElementById("uploadBtn").addEventListener("click", async function ()
     }
 
 });
+
