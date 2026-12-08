@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Customer Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Customer Intelligence</h1>
+        <p>AI Powered Customer Behavior Analysis</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Customer Spending Details</h2>
+
+            <form id="customerForm">
+
+                <div class="input-grid">
+
+                    <input type="number" id="Fresh" placeholder="Fresh" required min="0" step="any">
+
+                    <input type="number" id="Milk" placeholder="Milk" required min="0" step="any">
+
+                    <input type="number" id="Grocery" placeholder="Grocery" required min="0" step="any">
+
+                    <input type="number" id="Frozen" placeholder="Frozen" required min="0" step="any">
+
+                    <input type="number" id="Detergents_Paper" placeholder="Detergents Paper" required min="0"
+                        step="any">
+
+                    <input type="number" id="Delicassen" placeholder="Delicassen" required min="0" step="any">
+
+                </div>
+
+                <button type="submit">Predict Customer Category</button>
+
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Bulk Customer Analysis</h2>
+
+            <p>Upload your customer CSV dataset.</p>
+
+            <input type="file" id="csvFile" accept=".csv">
+
+            <button type="button" id="uploadBtn">
+                Upload & Analyze CSV
+            </button>
+
+            <div id="csvResult">
+                CSV analysis results will appear here.
+            </div>
+        </section>
+
+
+        <section class="card">
+            <h2>Prediction Result</h2>
+            <div id="predictionResult">
+                Enter customer data to get prediction.
+            </div>
+        </section>
+
+
+        <section class="card">
+            <h2>Gemini AI Insights</h2>
+
+            <input type="text" id="question" placeholder="Ask about customer spending..."
+                value="Analyze this customer's spending pattern.">
+
+            <button id="insightBtn">Generate AI Insights</button>
+
+            <div id="insightResult">
+                AI insights will appear here.
+            </div>
+        </section>
+
+
+        <section class="card">
+            <h2>Customer Spending Chart</h2>
+            <canvas id="spendingChart"></canvas>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Smart Customer Intelligence System | Powered by ML & Gemini AI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
